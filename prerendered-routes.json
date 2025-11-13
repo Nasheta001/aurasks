@@ -1,0 +1,9 @@
+{
+  "routes": {
+    "/aurasks": {},
+    "/aurasks/about-us": {},
+    "/aurasks/case-studies": {},
+    "/aurasks/contact-us": {},
+    "/aurasks/news": {}
+  }
+}
