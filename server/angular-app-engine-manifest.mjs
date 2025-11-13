@@ -1,6 +1,6 @@
 
 export default {
-  basePath: 'https://Nasheta001.github.io/aurasks',
+  basePath: '/aurasks',
   supportedLocales: {
   "en-US": ""
 },
