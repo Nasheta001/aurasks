@@ -1,0 +1,13 @@
+
+
+
+  .feature-item {
+    background-color: white;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+  .feature-item:hover {
+    background-color: #ff6600;
+    color: white;
+    border-color: #ff6600;
+  }

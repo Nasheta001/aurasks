@@ -3,10 +3,22 @@ import { BrowserModule, provideClientHydration, withEventReplay } from '@angular
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
+import { ErpSolution } from './erp-solution/erp-solution';
+import { AboutUs } from './about-us/about-us';
+import { ContactUs } from './contact-us/contact-us';
+import { CaseStudies } from './case-studies/case-studies';
+import { News } from './news/news';
+import { Navbar } from './navbar/navbar';
 
 @NgModule({
   declarations: [
-    App
+    App,
+    ErpSolution,
+    AboutUs,
+    ContactUs,
+    CaseStudies,
+    News,
+    Navbar
   ],
   imports: [
     BrowserModule,
